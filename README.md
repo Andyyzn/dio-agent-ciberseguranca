@@ -6,6 +6,7 @@ security-basics.md
 SKILL.md
 persona.md
 AGENTS.md e o README.md
+
 ele roda no harness do Google antigravity, vai acessar as melhorias nas pastas como update, e vai executar o update para virar um auxiliar e mentor nos estudos da cibersegurança.
 # 🤖 DIO Agent
 
